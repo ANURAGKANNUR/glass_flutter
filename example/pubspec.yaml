@@ -1,0 +1,14 @@
+name: liquid_glass_example
+description: Example app for liquid_glass_flutter.
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Use path for local development; use ^0.0.1+1 when using the published package.
+  liquid_glass_flutter:
+    path: ../
